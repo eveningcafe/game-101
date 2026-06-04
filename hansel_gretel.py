@@ -4,8 +4,7 @@
 HANSEL & GRETEL — Khu Rừng Của Những Lựa Chọn
 Một trò chơi phiêu lưu tương tác bằng văn bản.
 
-Dựa trên truyện cổ Grimm (1812), nhưng lồng ghép câu hỏi:
-   Mẹ kế là kẻ độc ác, hay chỉ là một vật tế thần?
+Dựa trên truyện cổ Grimm (1812).
 Lựa chọn của bạn sẽ dẫn tới những kết thúc khác nhau.
 
 Chạy:  python3 hansel_gretel.py
